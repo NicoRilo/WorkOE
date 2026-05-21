@@ -1,0 +1,32 @@
+.transition-all { transition: all 0.3s ease; }
+.rotate-180-n { transform: rotate(-90deg); }
+.nav-link:hover { color: white !important; }
+body {
+    overflow-x: hidden; /* Elimina el scroll horizontal */
+}
+.btn-xl {
+    font-size: 1.2rem;
+}
+
+.react-calendar {
+    width: 100% !important;
+    border: none !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.react-calendar__tile--active {
+    background: #0d6efd !important;
+    border-radius: 6px;
+}
+
+.react-calendar__navigation button {
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.react-calendar__month-view__weekdays {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #6c757d;
+}
