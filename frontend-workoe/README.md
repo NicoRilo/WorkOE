@@ -32,7 +32,7 @@ WorkOE es una plataforma integral para la gestión de órdenes de trabajo (OT), 
 
 1.  **Clonar el repositorio:**
     ```bash
-    git clone <https://github.com/tu-usuario/workoe-frontend.git>
+    git clone https://github.com/NicoRilo/WorkOE.git
     cd workoe-frontend
     ```
 

@@ -42,7 +42,7 @@ src/main/java/com/proyecto/backend_workoe
 ### Pasos para ejecutar
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/tu-usuario/backend-workoe.git
+   git clone https://github.com/NicoRilo/WorkOE.git
    ```
 
 2. **Configurar la base de datos:**
